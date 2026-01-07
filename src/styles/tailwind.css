@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #808080; /* gray-500 */
+    --color-foreground: #000000; /* black */
+    --color-border: #333333; /* gray-800 */
+    --color-input: #909090; /* gray-400 */
+    --color-ring: #000000; /* black */
+    
+    /* Card Colors */
+    --color-card: #909090; /* gray-400 */
+    --color-card-foreground: #000000; /* black */
+    
+    /* Popover Colors */
+    --color-popover: #909090; /* gray-400 */
+    --color-popover-foreground: #000000; /* black */
+    
+    /* Muted Colors */
+    --color-muted: #696969; /* gray-500 */
+    --color-muted-foreground: #333333; /* gray-800 */
+    
+    /* Primary Colors */
+    --color-primary: #000000; /* black */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #696969; /* gray-500 */
+    --color-secondary-foreground: #000000; /* black */
+    
+    /* Destructive Colors */
+    --color-destructive: #CC0000; /* red-700 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #CC0000; /* red-700 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Success Colors */
+    --color-success: #006600; /* green-800 */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    /* Warning Colors */
+    --color-warning: #FF6600; /* orange-600 */
+    --color-warning-foreground: #FFFFFF; /* white */
+    
+    /* Error Colors */
+    --color-error: #CC0000; /* red-700 */
+    --color-error-foreground: #FFFFFF; /* white */
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700;
+  }
+  
+  h1 {
+    font-size: 30px;
+  }
+  
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  
+  .font-data {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .brutalist-shadow {
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  .brutalist-border {
+    border: 3px solid;
+  }
+  
+  .brutalist-transition {
+    transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .brutalist-hover:hover {
+    transform: scale(0.98);
+  }
+  
+  .brutalist-focus:focus {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
